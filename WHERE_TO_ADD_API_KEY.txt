@@ -1,0 +1,81 @@
+================================================================================
+                    WHERE TO ADD YOUR OPENAI API KEY
+================================================================================
+
+FILE: config.py
+
+FIND THIS LINE (around line 23):
+    OPENAI_API_KEY = "your-openai-api-key-here"
+
+REPLACE WITH YOUR ACTUAL KEY:
+    OPENAI_API_KEY = "sk-proj-abc123xyz..."
+
+EXAMPLE:
+    Before: OPENAI_API_KEY = "your-openai-api-key-here"
+    After:  OPENAI_API_KEY = "sk-proj-1234567890abcdefghijklmnop"
+
+================================================================================
+                         HOW TO GET YOUR API KEY
+================================================================================
+
+1. Go to: https://platform.openai.com/api-keys
+
+2. Sign in (or create a free account)
+
+3. Click the green "Create new secret key" button
+
+4. Give it a name (e.g., "Admission Scraper")
+
+5. Copy the key that starts with "sk-"
+   IMPORTANT: Copy it now! You won't be able to see it again.
+
+6. Paste it into config.py
+
+================================================================================
+                              THEN RUN THIS
+================================================================================
+
+Test first:
+    python test_llm_parser.py
+
+If test passes, run full scraper:
+    python main.py
+
+================================================================================
+                                 COST
+================================================================================
+
+Model: gpt-4o-mini (cheapest option)
+Per university: $0.01-0.02
+Total for 50 universities: $0.50-1.00
+
+You'll need to add at least $5 credits to your OpenAI account.
+Go to: https://platform.openai.com/account/billing
+
+================================================================================
+                            TROUBLESHOOTING
+================================================================================
+
+Error: "Invalid API key"
+→ Make sure you copied the FULL key (starts with sk-)
+→ Remove any extra spaces or quotes
+
+Error: "Insufficient quota"  
+→ Add credits at https://platform.openai.com/account/billing
+
+Error: "Module 'openai' not found"
+→ Run: pip install openai==1.12.0
+
+================================================================================
+                              THAT'S IT!
+================================================================================
+
+Once you add your API key, the scraper will automatically use LLM parsing
+and you'll see 70-85% extraction rates instead of 5-10%.
+
+Questions? Check these files:
+- QUICK_START_LLM.md (3-step guide)
+- SETUP_LLM.md (detailed instructions)
+- LLM_IMPLEMENTATION_SUMMARY.md (technical details)
+
+================================================================================

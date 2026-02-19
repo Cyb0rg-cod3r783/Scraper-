@@ -1,0 +1,51 @@
+university_name,program_url,city,state,type
+Stanford University,https://cs.stanford.edu/admissions/masters-admissions,Stanford,CA,private
+Massachusetts Institute of Technology,https://www.eecs.mit.edu/academics/graduate-programs/master-of-science-in-computer-science/,Cambridge,MA,private
+Carnegie Mellon University,https://www.cs.cmu.edu/academics/masters/programs,Pittsburgh,PA,private
+University of California Berkeley,https://eecs.berkeley.edu/academics/graduate/research-programs/admissions,Berkeley,CA,public
+University of Illinois Urbana-Champaign,https://cs.illinois.edu/admissions/graduate/ms-program,Urbana,IL,public
+University of Texas at Austin,https://www.cs.utexas.edu/graduate-program/masters-program,Austin,TX,public
+Georgia Institute of Technology,https://www.cc.gatech.edu/degree-programs/master-science-computer-science,Atlanta,GA,public
+University of Washington,https://www.cs.washington.edu/academics/graduate/admissions,Seattle,WA,public
+Princeton University,https://www.cs.princeton.edu/graduate/admissions,Princeton,NJ,private
+Cornell University,https://www.cs.cornell.edu/masters/apply,Ithaca,NY,private
+Columbia University,https://www.cs.columbia.edu/education/ms/apply/,New York,NY,private
+University of California San Diego,https://cse.ucsd.edu/graduate/admissions,La Jolla,CA,public
+University of Michigan Ann Arbor,https://cse.engin.umich.edu/academics/graduate/,Ann Arbor,MI,public
+University of California Los Angeles,https://www.cs.ucla.edu/graduate-admission/,Los Angeles,CA,public
+University of Maryland College Park,https://www.cs.umd.edu/grad/admissions,College Park,MD,public
+Purdue University,https://www.cs.purdue.edu/graduate/admission/index.html,West Lafayette,IN,public
+University of Wisconsin Madison,https://www.cs.wisc.edu/graduate/,Madison,WI,public
+University of Pennsylvania,https://www.cis.upenn.edu/graduate/program-offerings/master-of-science-in-engineering/,Philadelphia,PA,private
+University of Southern California,https://www.cs.usc.edu/academic-programs/masters/,Los Angeles,CA,private
+Yale University,https://cpsc.yale.edu/academics/graduate-admissions,New Haven,CT,private
+Brown University,https://cs.brown.edu/degrees/masters/apply/,Providence,RI,private
+Duke University,https://masters.cs.duke.edu/admissions/,Durham,NC,private
+Johns Hopkins University,https://www.cs.jhu.edu/graduate-studies/masters-program/,Baltimore,MD,private
+Northwestern University,https://www.mccormick.northwestern.edu/computer-science/academics/graduate/ms-computer-science/,Evanston,IL,private
+Rice University,https://csweb.rice.edu/academics/graduate-programs/masters-program,Houston,TX,private
+University of North Carolina Chapel Hill,https://cs.unc.edu/academics/graduate/admissions/,Chapel Hill,NC,public
+Texas A&M University,https://engineering.tamu.edu/cse/academics/degrees/graduate/ms-cs.html,College Station,TX,public
+University of Florida,https://www.cise.ufl.edu/academics/graduate/admissions/,Gainesville,FL,public
+Ohio State University,https://cse.osu.edu/graduate/admissions,Columbus,OH,public
+Pennsylvania State University,https://www.eecs.psu.edu/students/graduate/admissions.aspx,University Park,PA,public
+Arizona State University,https://scai.engineering.asu.edu/graduate-computer-science/,Tempe,AZ,public
+University of California Irvine,https://www.ics.uci.edu/grad/admissions/,Irvine,CA,public
+University of Minnesota Twin Cities,https://cse.umn.edu/cs/graduate-admissions,Minneapolis,MN,public
+University of Colorado Boulder,https://www.colorado.edu/cs/academics/graduate-programs/ms-program,Boulder,CO,public
+Virginia Tech,https://cs.vt.edu/Graduate/Admissions.html,Blacksburg,VA,public
+North Carolina State University,https://www.csc.ncsu.edu/academics/graduate/admissions.php,Raleigh,NC,public
+University of Massachusetts Amherst,https://www.cics.umass.edu/admissions/masters,Amherst,MA,public
+University of Utah,https://www.cs.utah.edu/graduate/admissions/,Salt Lake City,UT,public
+Stony Brook University,https://www.cs.stonybrook.edu/students/Graduate-Studies/admissions,Stony Brook,NY,public
+Rutgers University,https://www.cs.rutgers.edu/academics/graduate/admissions,New Brunswick,NJ,public
+University of Illinois Chicago,https://cs.uic.edu/graduate/admissions/,Chicago,IL,public
+University of California Santa Barbara,https://www.cs.ucsb.edu/education/graduate/admissions,Santa Barbara,CA,public
+Indiana University Bloomington,https://cs.indiana.edu/programs/graduate/admissions.html,Bloomington,IN,public
+University of Iowa,https://cs.uiowa.edu/graduate/admissions,Iowa City,IA,public
+University of Notre Dame,https://cse.nd.edu/graduate-programs/admissions/,Notre Dame,IN,private
+George Washington University,https://www.seas.gwu.edu/ms-computer-science,Washington,DC,private
+Northeastern University,https://www.khoury.northeastern.edu/programs/ms-in-computer-science/,Boston,MA,private
+University of Tennessee Knoxville,https://www.eecs.utk.edu/academics/graduate-programs/,Knoxville,TN,public
+University of Arizona,https://www.cs.arizona.edu/graduate/admissions,Tucson,AZ,public
+University of Kansas,https://eecs.ku.edu/graduate-admissions,Lawrence,KS,public
